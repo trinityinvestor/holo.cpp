@@ -59,7 +59,7 @@ designed but not yet demonstrated (`verified-inference-landscape/docs/CROSS-MACH
 ## Running it yourself
 
 ```bash
-git clone --recurse-submodules https://github.com/humuhumu33/holo.cpp && cd holo.cpp
+git clone --recurse-submodules https://github.com/trinityinvestor/holo.cpp && cd holo.cpp
 bash build.sh
 holo pull models/bitnet_b1_58-xl-TQ2_0.gguf     # or any GGUF you have
 bash demo.sh

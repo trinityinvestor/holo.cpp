@@ -126,7 +126,7 @@ base URL change.
 ## Build
 
 ```bash
-git clone --recurse-submodules https://github.com/humuhumu33/holo.cpp
+git clone --recurse-submodules https://github.com/trinityinvestor/holo.cpp
 cd holo.cpp
 bash build.sh
 ```
